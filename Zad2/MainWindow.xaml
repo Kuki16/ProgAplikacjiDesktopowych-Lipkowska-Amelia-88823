@@ -349,7 +349,7 @@
                 </Border.Background>
 
                 <ScrollViewer VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Disabled">
-                    <StackPanel VerticalAlignment="Center" HorizontalAlignment="Center" Margin="40">
+                    <StackPanel VerticalAlignment="Center" HorizontalAlignment="Stretch" MaxWidth="480" Margin="20,40">
 
                         <!-- TYTUŁ POWITALNY -->
                         <TextBlock Text="Witaj w Centrum Sterowania"
@@ -379,67 +379,76 @@
                         <!-- KARTA 1: KONFIGURACJA (akcent niebieski) -->
                         <Border Margin="0,0,0,10" Padding="16,12" CornerRadius="8"
                                 Background="#21262D" BorderThickness="1"
-                                BorderBrush="#30363D" HorizontalAlignment="Center"
-                                MinWidth="420">
-                            <StackPanel Orientation="Horizontal">
-                                <Border Width="32" Height="32" CornerRadius="6"
+                                BorderBrush="#30363D" HorizontalAlignment="Stretch">
+                            <Grid>
+                                <Grid.ColumnDefinitions>
+                                    <ColumnDefinition Width="Auto"/>
+                                    <ColumnDefinition Width="*"/>
+                                </Grid.ColumnDefinitions>
+                                <Border Grid.Column="0" Width="32" Height="32" CornerRadius="6"
                                         Background="#1E2A3B" BorderBrush="#58A6FF" BorderThickness="1"
                                         Margin="0,0,14,0" VerticalAlignment="Center">
                                     <TextBlock Text="↑" Foreground="#58A6FF" FontSize="16" FontWeight="Bold"
                                                HorizontalAlignment="Center" VerticalAlignment="Center"/>
                                 </Border>
-                                <StackPanel VerticalAlignment="Center">
+                                <StackPanel Grid.Column="1" VerticalAlignment="Center">
                                     <TextBlock Text="Konfiguracja i pomoc"
                                                Foreground="#E6EDF3" FontWeight="SemiBold" FontSize="14"/>
                                     <TextBlock Text="W górnym menu znajdziesz ustawienia zaawansowane oraz centrum pomocy."
                                                Foreground="#8B949E" FontSize="12" Margin="0,2,0,0"
-                                               TextWrapping="Wrap" MaxWidth="340"/>
+                                               TextWrapping="Wrap"/>
                                 </StackPanel>
-                            </StackPanel>
+                            </Grid>
                         </Border>
 
                         <!-- KARTA 2: NAWIGACJA (akcent fioletowy) -->
                         <Border Margin="0,0,0,10" Padding="16,12" CornerRadius="8"
                                 Background="#21262D" BorderThickness="1"
-                                BorderBrush="#30363D" HorizontalAlignment="Center"
-                                MinWidth="420">
-                            <StackPanel Orientation="Horizontal">
-                                <Border Width="32" Height="32" CornerRadius="6"
+                                BorderBrush="#30363D" HorizontalAlignment="Stretch">
+                            <Grid>
+                                <Grid.ColumnDefinitions>
+                                    <ColumnDefinition Width="Auto"/>
+                                    <ColumnDefinition Width="*"/>
+                                </Grid.ColumnDefinitions>
+                                <Border Grid.Column="0" Width="32" Height="32" CornerRadius="6"
                                         Background="#2D1F3D" BorderBrush="#BC8CFF" BorderThickness="1"
                                         Margin="0,0,14,0" VerticalAlignment="Center">
                                     <TextBlock Text="←" Foreground="#BC8CFF" FontSize="16" FontWeight="Bold"
                                                HorizontalAlignment="Center" VerticalAlignment="Center"/>
                                 </Border>
-                                <StackPanel VerticalAlignment="Center">
+                                <StackPanel Grid.Column="1" VerticalAlignment="Center">
                                     <TextBlock Text="Menu nawigacyjne"
                                                Foreground="#E6EDF3" FontWeight="SemiBold" FontSize="14"/>
                                     <TextBlock Text="Skorzystaj z panelu po lewej, aby przejść do projektów, biblioteki lub statystyk."
                                                Foreground="#8B949E" FontSize="12" Margin="0,2,0,0"
-                                               TextWrapping="Wrap" MaxWidth="340"/>
+                                               TextWrapping="Wrap"/>
                                 </StackPanel>
-                            </StackPanel>
+                            </Grid>
                         </Border>
 
                         <!-- KARTA 3: AKCJE PODRĘCZNE (akcent zielony) -->
                         <Border Margin="0,0,0,10" Padding="16,12" CornerRadius="8"
                                 Background="#21262D" BorderThickness="1"
-                                BorderBrush="#30363D" HorizontalAlignment="Center"
-                                MinWidth="420">
-                            <StackPanel Orientation="Horizontal">
-                                <Border Width="32" Height="32" CornerRadius="6"
+                                BorderBrush="#30363D" HorizontalAlignment="Stretch">
+                            <Grid>
+                                <Grid.ColumnDefinitions>
+                                    <ColumnDefinition Width="Auto"/>
+                                    <ColumnDefinition Width="*"/>
+                                </Grid.ColumnDefinitions>
+                                <Border Grid.Column="0" Width="32" Height="32" CornerRadius="6"
                                         Background="#1A2E20" BorderBrush="#3FB950" BorderThickness="1"
                                         Margin="0,0,14,0" VerticalAlignment="Center">
                                     <TextBlock Text="↓" Foreground="#3FB950" FontSize="16" FontWeight="Bold"
                                                HorizontalAlignment="Center" VerticalAlignment="Center"/>
                                 </Border>
-                                <StackPanel VerticalAlignment="Center">
+                                <StackPanel Grid.Column="1" VerticalAlignment="Center">
                                     <TextBlock Text="Akcje podręczne"
                                                Foreground="#E6EDF3" FontWeight="SemiBold" FontSize="14"/>
                                     <TextBlock Text="Najczęściej używane operacje - zapis, eksport, drukowanie - znajdziesz na pasku u dołu okna."
                                                Foreground="#8B949E" FontSize="12" Margin="0,2,0,0"
-                                               TextWrapping="Wrap" MaxWidth="340"/>
+                                               TextWrapping="Wrap"/>
                                 </StackPanel>
-                            </StackPanel>
+                            </Grid>
                         </Border>
 
                         <!-- STOPKA - zachęta do działania -->
